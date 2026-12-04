@@ -320,13 +320,15 @@ body {
     flex-wrap: wrap;
     gap: 8px;
   }
+  /* 按文字宽度排，放不下就整颗换到下一行：之前强拆五等分 + nowrap，
+     「导出完整详批」六个字在 393px 下只剩 67px 宽，直接截字 */
   .heading-actions .button,
   .heading-actions a.button {
-    flex: 1 1 0;
+    flex: 0 1 auto;
     min-width: 0;
-    min-height: 42px;
+    min-height: 40px;
     margin: 0;
-    padding: 0 8px;
+    padding: 0 12px;
     font-size: 12px;
     white-space: nowrap;
   }
@@ -579,8 +581,8 @@ body {
   .analysis-layout > .report-toc::-webkit-scrollbar { display: none; }
   .report-toc h3,
   .report-toc small { display: none; }
-  .report-toc a,
-  .report-toc a strong {
+  /* 只有 a 这一层画框；里面的 strong 只当文字容器，否则就是一个 chip 套着另一个 chip */
+  .report-toc a {
     display: inline-flex;
     align-items: center;
     flex: none;
@@ -595,10 +597,25 @@ body {
     white-space: nowrap;
     margin: 0;
   }
-  .report-toc a.toc-ai {
-    background: var(--wine);
-    border-color: var(--wine);
-    color: #fff8ec;
+  .report-toc a strong {
+    display: inline;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+  }
+  /* 目录 chip 统一用卡片底色，不再用酒红实心块；主次只靠字重区分，不留红色 */
+  .report-toc a.toc-ai,
+  .report-toc a.toc-ai strong {
+    background: #fffdf8;
+    border-color: var(--line);
+    color: #54574c !important;
+    font-weight: 600;
   }
   .report-toc a:active { background: #f4e9e8; color: var(--wine); }
 
@@ -876,7 +893,7 @@ body {
   main { padding-left: calc(var(--mt-pad) + var(--mt-safe-l)); padding-right: calc(var(--mt-pad) + var(--mt-safe-r)); }
   .topbar { padding-left: 12px; padding-right: 12px; }
   .page-heading h1 { font-size: 23px !important; }
-  .heading-actions .button { flex: 1 1 0; padding: 0 4px; font-size: 11.5px; }
+  .heading-actions .button { flex: 0 1 auto; padding: 0 9px; font-size: 11.5px; }
   .heading-actions .button .ico,
   .heading-actions .button span { display: none; }
   .chart-table th:first-child { width: 38px; }
@@ -887,7 +904,8 @@ body {
   .sidebar nav a .nav-icon { font-size: 17px; }
   .ai-bubble { font-size: 13.5px; }
   .course-list { grid-template-columns: 1fr; }
-  .report-toc a, .report-toc a strong { font-size: 11.5px; padding: 0 10px; }
+  .report-toc a { font-size: 11.5px; padding: 0 10px; }
+  .report-toc a strong { padding: 0; }
 }
 
 /* ---------- 3. 极窄兜底：320px ---------- */
@@ -898,7 +916,7 @@ body {
   .chart-table th { font-size: 9.5px; }
   .annual-chip { font-size: 11px; padding: 6px 9px; }
   .sidebar nav a .nav-short { font-size: 9.5px; }
-  .heading-actions .button { flex: 1 1 46%; }
+  .heading-actions .button { flex: 0 1 auto; }
 }
 
 /* ---------- 4. 横屏（游戏中/看表时） ---------- */
