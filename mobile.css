@@ -1037,3 +1037,37 @@ body {
     max-width: 100%;
   }
 }
+
+/* ---------- 9. 八步解盘（手机端） ---------- */
+@media screen and (max-width: 1024px) {
+  .eight-page { gap: 13px; max-width: none; }
+  .eight-card .eight-body { padding: 0 13px 14px; }
+  .eight-facts { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .eight-facts > div:last-child { grid-column: 1 / -1; }
+  .eight-facts > div { padding: 8px 10px; }
+  .eight-facts span { font-size: 12.5px; }
+  .eight-rule { font-size: 12.5px; padding: 10px 11px; }
+  .eight-block { padding: 10px 11px; }
+  .eight-block > p { font-size: 12.5px; line-height: 1.85; }
+  .med { min-width: 0; flex: 1 1 auto; padding: 7px 10px; }
+  .med b { font-size: 13px; }
+  .career-row { padding: 10px 11px; }
+  .career-head b { font-size: 14px; }
+  .career-row p { font-size: 12px; }
+  .career-line { grid-template-columns: 84px 1fr 28px; font-size: 11.5px; }
+  .wrow { grid-template-columns: 84px 1fr 66px; gap: 8px; }
+  .wlabel { font-size: 12px; }
+  .wval { font-size: 11px; }
+  .city-pick .seg { flex: 1 1 30%; min-height: 40px; font-size: 12px; padding: 6px 8px; }
+  .wealth-total { padding: 12px 13px; gap: 8px; }
+  .wealth-total b { font-size: 26px; }
+  .wealth-total strong { margin-left: 0; flex: 1 1 100%; font-size: 19px; }
+  .wealth-detail li { grid-template-columns: 78px 30px 1fr; font-size: 11.5px; }
+  .luck-pick .chip, .year-pick .chip { min-height: 34px; display: inline-flex; align-items: center; font-size: 11.5px; padding: 0 10px; }
+  .eight-more summary { min-height: 38px; display: flex; align-items: center; }
+  .annual-item { grid-template-columns: 52px 1fr; gap: 4px 8px; padding: 8px 0; }
+  .annual-item p { grid-column: 1 / -1; font-size: 12px; }
+  .annual-item small { grid-column: 1 / -1; font-size: 10.5px; }
+  .annual-head b { font-size: 17px; }
+  .eight-src .eight-body p { font-size: 12px; }
+}

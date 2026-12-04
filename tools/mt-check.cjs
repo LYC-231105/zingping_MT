@@ -28,6 +28,7 @@ const DEVICES = [
 const ROUTES = [
   ['chart', '#chart', '排盘'],
   ['analysis', '#analysis', '详批'],
+  ['eight', '#eight', '八步'],
   ['ai', '#ai', 'AI'],
   ['work', '#work', '带练'],
   ['learn', '#learn', '学堂'],

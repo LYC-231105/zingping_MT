@@ -237,6 +237,32 @@ async function run({ label, base, vp }) {
     await sleep(900);
     rec('命例：载入示范命盘', caseBtn && (await page.evaluate(() => location.hash === '#chart' && !!document.querySelector('.chart-table'))));
 
+    // ---------- 八步解盘 ----------
+    await go('#chart', 500);
+    await page.evaluate(() => document.querySelector('[data-action="demo"]')?.click());
+    await sleep(800);
+    await go('#eight', 900);
+    rec('八步解盘：四张卡齐全', await page.evaluate(() => document.querySelectorAll('.eight-card').length === 4));
+    rec('八步解盘：月令病药有药路', await page.evaluate(() => !!document.querySelector('.eight-rule') && document.querySelectorAll('.med').length > 0));
+    rec('八步解盘：职业取象给出前三', await page.evaluate(() => document.querySelectorAll('.career-row').length >= 1));
+    const w1 = await page.evaluate(() => document.querySelector('.wealth-total b')?.textContent || '');
+    await page.evaluate(() => document.querySelector('[data-city-tier="t3"]')?.click());
+    await sleep(600);
+    const w2 = await page.evaluate(() => document.querySelector('.wealth-total b')?.textContent || '');
+    rec('八步解盘：城市档位可切换', w1 && w2 && w1 !== w2, `${w1}→${w2}`);
+    rec('八步解盘：城市档位写回本机', await page.evaluate(() => { try { return !!JSON.parse(localStorage.getItem('ziping.cityTier') || '""'); } catch { return false; } }));
+    const y1 = await page.evaluate(() => document.querySelector('.annual-head b')?.textContent || '');
+    await page.evaluate(() => document.querySelector('[data-eight-year="2028"]')?.click());
+    await sleep(600);
+    const y2 = await page.evaluate(() => document.querySelector('.annual-head b')?.textContent || '');
+    rec('八步解盘：流年可切换', y1 && y2 && y1 !== y2, `${y1}→${y2}`);
+    await page.evaluate(() => document.querySelector('[data-eight-luck="1"]')?.click());
+    await sleep(600);
+    rec('八步解盘：大运可切换', await page.evaluate(() => !!document.querySelector('.luck-pick .chip.on')));
+    rec('八步解盘：无横向溢出', await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+    await page.evaluate(() => document.querySelector('[data-city-tier="t1"]')?.click());
+    await sleep(400);
+
     // ---------- 计算与依据 ----------
     await go('#about', 600);
     rec('计算与依据：约定表', await page.evaluate(() => !!document.querySelector('.definition-table')));
