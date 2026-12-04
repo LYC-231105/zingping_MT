@@ -560,6 +560,13 @@ body {
     white-space: nowrap;
   }
   .work-toc a:active { background: #f4e9e8; color: var(--wine); }
+  /* 自动落到内容区时，让开顶部栏（--mt-top-h 随断点变化，这里跟着走） */
+  #main > * { scroll-margin-top: calc(var(--mt-top-h) + 12px); }
+  .lesson-article,
+  .course-summary,
+  .practice-settings,
+  .ai-embed { scroll-margin-top: calc(var(--mt-top-h) + 12px); }
+
   /* 横滑 chips 里那条「问 AI 这一步」：去掉竖排时用的上分隔线，跟其它 chip 同形 */
   .work-toc a.toc-ai-link {
     margin: 0;
