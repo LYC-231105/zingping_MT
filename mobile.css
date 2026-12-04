@@ -609,11 +609,17 @@ body {
     font-weight: inherit;
     color: inherit;
   }
-  /* 目录 chip 统一用卡片底色，不再用酒红实心块；主次只靠字重区分，不留红色 */
-  .report-toc a.toc-ai,
-  .report-toc a.toc-ai strong {
+  /* 目录 chip 统一用卡片底色，不再用酒红实心块；主次只靠字重区分，不留红色。
+     底色和边框只给 a 这一层，strong 保持全透明，避免又是一层套着的框 */
+  .report-toc a.toc-ai {
     background: #fffdf8;
     border-color: var(--line);
+    color: #54574c;
+    font-weight: 600;
+  }
+  .report-toc a.toc-ai strong {
+    background: none;
+    border: 0;
     color: #54574c !important;
     font-weight: 600;
   }
