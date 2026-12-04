@@ -1,0 +1,562 @@
+{
+ "version": "0.9.11",
+ "createdAt": "2026-12-04T03:10:53Z",
+ "scope": "网页交付文件完整性；不认证预测效果",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 251,
+   "sha256": "da9ebaeabbad4655e5a1b74fb4ba79f83a45de0a2310060f8e8c4ef06e8466f3"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 517,
+   "sha256": "2d0ef159887891ac785b134b582f4a3092fa065a2628618e8374656dabe4d1d5"
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 2927,
+   "sha256": "1c50a36daed4ff84feebaefad4ef494833bad711146767cf8d0b10110100725f"
+  },
+  {
+   "path": "AI部署说明.md",
+   "bytes": 13203,
+   "sha256": "f602dff5667013d509d51ce20f93cf06382438bfe99c2f7721f54e858fd38e26"
+  },
+  {
+   "path": "README.md",
+   "bytes": 2468,
+   "sha256": "7d765d26ca21e6dbccd1b443dc717103696c7f5c025b2f07126036f955a4706c"
+  },
+  {
+   "path": "academy-advanced.js",
+   "bytes": 41992,
+   "sha256": "95d9634ba9f17f2654f1d8fa905ad746814611e3820d23dae0b26541d742abc3"
+  },
+  {
+   "path": "academy.js",
+   "bytes": 43512,
+   "sha256": "88c24101f063680d02dea327234d6b9059f1288154fb2afecd6b16d8ac51b992"
+  },
+  {
+   "path": "ai.config.example.json",
+   "bytes": 951,
+   "sha256": "cea8dbfd2bd9aeccf62eedf240adafda630a36dcf8c4e9d7cc698d5feff6fa4b"
+  },
+  {
+   "path": "ai.js",
+   "bytes": 29493,
+   "sha256": "ea0b4724382db1eb709d1cd2da9a2fec8315d4cd545b9561a2d45113be6d504e"
+  },
+  {
+   "path": "app.js",
+   "bytes": 199713,
+   "sha256": "321a85e77c107cf99e0156d1450141343a6f49f5fa743b308acb33da035a5ebc"
+  },
+  {
+   "path": "assets/seal.svg",
+   "bytes": 350,
+   "sha256": "19148b2f1f304b0966d61f01070e184474a1d5d3026e601b4aa13c20ae5ac9d3"
+  },
+  {
+   "path": "books/BK01.js",
+   "bytes": 216452,
+   "sha256": "b09159e00f4e751fe83102e2d30c58b22b6f234d644fec308d1856a4cb6e3424"
+  },
+  {
+   "path": "books/BK02.js",
+   "bytes": 3694494,
+   "sha256": "6948f5c692ee3aaabacbc1066bc11166b6b063e43c4b255fb2c46cb0fc7fe97a"
+  },
+  {
+   "path": "books/BK03.js",
+   "bytes": 1055178,
+   "sha256": "0437d605238e1b2431491c008d649247cfc8f9e627c4138ec365763046a1883c"
+  },
+  {
+   "path": "books/BK04.js",
+   "bytes": 723130,
+   "sha256": "81c57aa7840f9abbf18db4185608c229e0e2346e67a4ff4480127ab75bc2f054"
+  },
+  {
+   "path": "books/BK05.js",
+   "bytes": 344090,
+   "sha256": "51a06cf2dd5f4d1136648bb6ca5667ce95695bfa664637e9b0a9eb07dd8dded6"
+  },
+  {
+   "path": "books/BK06.js",
+   "bytes": 1496403,
+   "sha256": "a2b0bb85141de6194725f3dbb4e5bd815c8d3b8774c4e0f264c240990ceb7193"
+  },
+  {
+   "path": "books/BK07.js",
+   "bytes": 268311,
+   "sha256": "528fe6767b5213e79bff50d4fbbef562639bdade699e142e4264ebfd6c4d580e"
+  },
+  {
+   "path": "case-map.js",
+   "bytes": 47485,
+   "sha256": "31d27424eccfd3894eb3a4bb5c5154d67acb01a75098f7927f6a881afe5cc5ff"
+  },
+  {
+   "path": "cases-deep.js",
+   "bytes": 38204,
+   "sha256": "66ab0f3751a2656770eb494a30a851107c95c90b1d527cb208546a69f8e05269"
+  },
+  {
+   "path": "cases-more.js",
+   "bytes": 74376,
+   "sha256": "a57800f33c623af13609b7524d740694d76df21383276252642ac4b4bbf3822c"
+  },
+  {
+   "path": "content.js",
+   "bytes": 276763,
+   "sha256": "e3fe562df53b25ed5c9bfadd7c475173ee6998de885ede24823df887a8bc151b"
+  },
+  {
+   "path": "deep.js",
+   "bytes": 17273,
+   "sha256": "d1b4a9f44a0a2b5d6ba500f9dd01723548813df6e61cd73dc244a57d4ab2a700"
+  },
+  {
+   "path": "engine.js",
+   "bytes": 18312,
+   "sha256": "d2be3a7a559c6daceaf06de5f6a899066c957ff90cd3924bf77f737c68ddb2c4"
+  },
+  {
+   "path": "extra.js",
+   "bytes": 24886,
+   "sha256": "166bafa9195a9038cd9dfef8192c54d62b1f0972f239baba74a692c8d4bd632f"
+  },
+  {
+   "path": "geo.js",
+   "bytes": 64775,
+   "sha256": "a59e13afcddc8d9aec80f621c98c7c53d9c650c98ec90a216961f95e0559f5c9"
+  },
+  {
+   "path": "index.html",
+   "bytes": 4390,
+   "sha256": "3aaf00dc00fe8bb56249654a6e40fe97ead225ea702f3aa460a8dede84124975"
+  },
+  {
+   "path": "lessons-deep.js",
+   "bytes": 157821,
+   "sha256": "bba81dcc268e2c90839679af286dd0bf441b26873293c54510715621c71f485d"
+  },
+  {
+   "path": "lessons-order.js",
+   "bytes": 4618,
+   "sha256": "6505b975035e5b567e0f5171467cf2ffdae00e2b5b0d4c80aecb8a84ea8c579a"
+  },
+  {
+   "path": "package.json",
+   "bytes": 545,
+   "sha256": "4eb7c2098b3fe6c6d7dd2a4aa038c4fd70ab1df96c368fba138514978d574d38"
+  },
+  {
+   "path": "places.js",
+   "bytes": 24439,
+   "sha256": "857f2d2e0f9cb986b540ac3b7e4cfdbecca0119e20353cc0717b5dff1b2a6eca"
+  },
+  {
+   "path": "private/passages.jsonl",
+   "bytes": 8163040,
+   "sha256": "4cc148eb663e65e2b7e4578b1a8d564e990f0a1e0230a2c9a1d670bb3569981b"
+  },
+  {
+   "path": "reading.js",
+   "bytes": 26843,
+   "sha256": "8ee2c123205365747219731bf57ef5edf1fbd98381d28c38b1e77d7be0c8414a"
+  },
+  {
+   "path": "references/GitHub公开范围与来源核验.json",
+   "bytes": 1725,
+   "sha256": "80283b644ee3454797f9c7592229fb62c4a5219fd9d73bc9a9386f5df13cee84"
+  },
+  {
+   "path": "references/V0.1_验收记录_历史.md",
+   "bytes": 3225,
+   "sha256": "00c76c72ffcfae73b64bb066ac284b1287e5b9fde12cc8608f2d2b66f6590b7f"
+  },
+  {
+   "path": "references/V03_补充教学来源核验.json",
+   "bytes": 4450,
+   "sha256": "006266f7fe576d80045030fc0ed2c1efe42c04f1812413654c656c98383971a1"
+  },
+  {
+   "path": "references/男女取法与教学修订说明.md",
+   "bytes": 1552,
+   "sha256": "492bf8f9d7df61d3bd64517c882e46824331bc2f7585ef0a04ad3a28ad4781d5"
+  },
+  {
+   "path": "references/男女教学_原文核验.json",
+   "bytes": 15543,
+   "sha256": "e5d013c73746d4ad2085f14f4fde7aba8e49e1fe5b1830ec5db9497ef6b92d4c"
+  },
+  {
+   "path": "references/离线书库核验.json",
+   "bytes": 1533,
+   "sha256": "079eb5dbd3612137ee60d83a4f6431f52c081d462b780c9107984d5bf0f923fb"
+  },
+  {
+   "path": "references/联网资料核验.json",
+   "bytes": 2880,
+   "sha256": "543b70af9e023ce8409107625036f637aa00fd8ea6b5c81f3205b77fcf2bbeb2"
+  },
+  {
+   "path": "references/详批方法研究.md",
+   "bytes": 2685,
+   "sha256": "6ea2a8f701c2f3e9e048c31bd41031ab1dac339a66f57d27259c7ba664fe5701"
+  },
+  {
+   "path": "server.cjs",
+   "bytes": 22123,
+   "sha256": "04c66293968fadbd2fe1896d0a684cfc1cdc57cec302957aa806a69a80f00243"
+  },
+  {
+   "path": "styles.css",
+   "bytes": 98501,
+   "sha256": "202f4671437fec76ae5841db8054d62f471593e359a8082ea5d6f83f94748fcb"
+  },
+  {
+   "path": "tables.js",
+   "bytes": 20837,
+   "sha256": "e2c870194c9a6470fd64a19b09a730b8d076d75d01e7f8d535e7cb2101e66691"
+  },
+  {
+   "path": "tests/GitHub同步规则验收.json",
+   "bytes": 955,
+   "sha256": "f4a0212bbbff64064c79514a1825049ad0714f9fb2d72b018d8fd9f09d8a81b2"
+  },
+  {
+   "path": "tests/V02_D盘实际打开验收.json",
+   "bytes": 902,
+   "sha256": "fc4a69bbeea896fc8d7ce98f280a0c30fa5ae3d17a6353e0194a632a9ce11db8"
+  },
+  {
+   "path": "tests/V02_书库完整性.json",
+   "bytes": 1145,
+   "sha256": "a23d5d8c32262b1d18f4acc746dcd117bded60bcf638b97ca7d17e337a3d8b3a"
+  },
+  {
+   "path": "tests/V02_离线与教学验收.json",
+   "bytes": 2355,
+   "sha256": "81231742c4f1e836839f5ab7a30bcb9074e67399c395867f0aadf1c3f70f6318"
+  },
+  {
+   "path": "tests/V03_D盘实际验收.json",
+   "bytes": 1939,
+   "sha256": "b888e76b0f6803530424563d63305f503edb5b663a7d10a820f921699bf094fa"
+  },
+  {
+   "path": "tests/V03_浏览器综合验收.json",
+   "bytes": 4663,
+   "sha256": "702e5a980337e273ae7a14d1b4b4c069395454eefc1ecd7d23f97e1b14431923"
+  },
+  {
+   "path": "tests/V03_详批与教学逻辑验收.json",
+   "bytes": 7268,
+   "sha256": "bc6ada96a9ba552283ac9d7f116d1af10d947c056153398e4121226d63af8ca9"
+  },
+  {
+   "path": "tests/accuracy.test.cjs",
+   "bytes": 13980,
+   "sha256": "3fbb35aaa52c6c7842b6d7888ab402f0bce4d94af4985bbadbfca0f42114a17d"
+  },
+  {
+   "path": "tests/ai-proxy.test.cjs",
+   "bytes": 19726,
+   "sha256": "3f4bc93f7477114a163b000316ac03ae14766c945f5b1b5c36090e9c1707e53f"
+  },
+  {
+   "path": "tests/cases.test.cjs",
+   "bytes": 5178,
+   "sha256": "bfa57e8078249993176baec3c41b13d6d3d5926c95edc593c3dba8009cb40ce1"
+  },
+  {
+   "path": "tests/deep.test.cjs",
+   "bytes": 3829,
+   "sha256": "691a57bb198cf3939baf063de176ada88df2679e22c70053ac133323308e84ab"
+  },
+  {
+   "path": "tests/engine.test.cjs",
+   "bytes": 9178,
+   "sha256": "0f8155a9f87916f91511fb79c96fc28ace8432fd5929cb7d525ea56a0dd175bf"
+  },
+  {
+   "path": "tests/extra.test.cjs",
+   "bytes": 13578,
+   "sha256": "c8a00cac6f228e4ba9e2415839124e033e0b4965a8a0c20562d59128c6e12478"
+  },
+  {
+   "path": "tests/fixtures/sxtwl_1500参考盘.json",
+   "bytes": 676783,
+   "sha256": "b93f269e478841f8476c1762070a7cb15cd81c6051eccecb47ee4ea425748ec3"
+  },
+  {
+   "path": "tests/fixtures/节令边界待集成测试.json",
+   "bytes": 53627,
+   "sha256": "8deba8a9f50249a3db564485ad1ff7a70998f104fbb95d52e75b344edb48836c"
+  },
+  {
+   "path": "tests/reading.test.cjs",
+   "bytes": 6218,
+   "sha256": "45d0df025031dce98b8ae3d9333390d788fb8f186efa69a0bd66e4f26c80d75d"
+  },
+  {
+   "path": "tests/tables.test.cjs",
+   "bytes": 3157,
+   "sha256": "65894e998daa0d417f3db1adac5c78bd8ac240404085f4ba2c1600276e404955"
+  },
+  {
+   "path": "tests/teach.test.cjs",
+   "bytes": 10316,
+   "sha256": "6b4ec95cddfd80babf6d5a315b7d0fbb721c4138532afe19cf0d1637c5a4df09"
+  },
+  {
+   "path": "tests/浏览器验收结果.json",
+   "bytes": 2169,
+   "sha256": "fa556e551258881996f0382fb0011d3986a9a004b45feacc59868a873cf17810"
+  },
+  {
+   "path": "tests/计算测试结果.json",
+   "bytes": 1350,
+   "sha256": "f16448d22b0e2a115a773b11e35410339bf0f10383731d61543e051a7e35d6ff"
+  },
+  {
+   "path": "tools/gen-case-map.cjs",
+   "bytes": 17626,
+   "sha256": "e8e989eeba887a33d9763c64c447a05d24cb73f01a37f911b96a8e383770cc74"
+  },
+  {
+   "path": "tools/gen-cases.cjs",
+   "bytes": 22121,
+   "sha256": "416d9dd752f0b64a91408c1d3166592212faaa9fc423bc1d583234052987e786"
+  },
+  {
+   "path": "upload-github.ps1",
+   "bytes": 6068,
+   "sha256": "5701b4c138539732ac518e903de1106412c48fe761f30aca62a52f141b9cd811"
+  },
+  {
+   "path": "vendor/lunar.LICENSE",
+   "bytes": 1061,
+   "sha256": "d9210caf1844dcf410095cea464b79800aad30dbd49df092076b9f0ddc015404"
+  },
+  {
+   "path": "vendor/lunar.js",
+   "bytes": 436585,
+   "sha256": "84f0105dd1c0be1c39990a0f38084f857901b1368c787c70b5687c8afd02298a"
+  },
+  {
+   "path": "上传GitHub.cmd",
+   "bytes": 186,
+   "sha256": "6538737ea9f64b596ab4f39b4d04dce64078453dab981742d9e0dd96696c88a1"
+  },
+  {
+   "path": "使用说明.md",
+   "bytes": 24816,
+   "sha256": "f7fe8609f5a5c4a3aec7e746f74f0c9561170550f847abd42d1c9e53943e1990"
+  },
+  {
+   "path": "启动网页.cmd",
+   "bytes": 601,
+   "sha256": "d20ba64698763fb542e76a9413796eea54d46cf037e1fb61bff85567294d65f2"
+  },
+  {
+   "path": "更新说明_V0.2.md",
+   "bytes": 1799,
+   "sha256": "717200e2b20d39ed010e0fc602760b1ceb514feaab0860bc1f96650fa62c5556"
+  },
+  {
+   "path": "更新说明_V0.3.md",
+   "bytes": 2257,
+   "sha256": "c86b81cba823d43eb6ac01e71200227b3ea6b374113b064f9c71c581ed71624f"
+  },
+  {
+   "path": "更新说明_V0.4.md",
+   "bytes": 5875,
+   "sha256": "176b95a93d0a07e5cf4d769f804496119afcd68c188b497eadebdf217004fc82"
+  },
+  {
+   "path": "更新说明_V0.5.md",
+   "bytes": 6385,
+   "sha256": "5f771b921e95c03ab6a840f3e038308154778b73b5e5725d26cd7060ff996d59"
+  },
+  {
+   "path": "更新说明_V0.6.md",
+   "bytes": 6615,
+   "sha256": "8fab74b1a0462c890d5674ffb744e23c378baa7e6c22213db6cd158d0de544be"
+  },
+  {
+   "path": "更新说明_V0.7.1.md",
+   "bytes": 4498,
+   "sha256": "851bdd6b8897ca12e12e395b83dc9b83bb7504b2d7a56f9875511c0ee32fb16f"
+  },
+  {
+   "path": "更新说明_V0.7.2.md",
+   "bytes": 5753,
+   "sha256": "020bd278a04149380f9faec99d02fcaf7943d60a311f90d914a479110e40db91"
+  },
+  {
+   "path": "更新说明_V0.7.3.md",
+   "bytes": 3426,
+   "sha256": "aa29e5efff92a72bf4c5e947136e6461056557e964ad2d98fd8e0f86eb82f47e"
+  },
+  {
+   "path": "更新说明_V0.7.md",
+   "bytes": 7067,
+   "sha256": "c4d3ab36e5313fc1ed3c98e85f94efecf365d6c8e9566d77384f16c7f16ee7b9"
+  },
+  {
+   "path": "更新说明_V0.8.0.md",
+   "bytes": 6430,
+   "sha256": "3c8780b00e7d6d84827857867a02cc641efa33d02b56fc5a65a8c69be0ea733d"
+  },
+  {
+   "path": "更新说明_V0.8.1.md",
+   "bytes": 2920,
+   "sha256": "bd9130114306301aabc9dd7da3ad6499dc2289fa122efb0617baf33446091f56"
+  },
+  {
+   "path": "更新说明_V0.9.0.md",
+   "bytes": 6283,
+   "sha256": "ec214c17b28a58e6125815be7bfe1e83f079a206543a521c9686c810af2e74bb"
+  },
+  {
+   "path": "更新说明_V0.9.1.md",
+   "bytes": 5082,
+   "sha256": "c7d1c564e6d86c796f4aed56af01bc5f2133cac8e7456b0359e31783a26e3946"
+  },
+  {
+   "path": "更新说明_V0.9.2.md",
+   "bytes": 2933,
+   "sha256": "bd037b6081dcc4402ffff0cdb9c1fbb3435669b225da02109dcdd5b07a39d73a"
+  },
+  {
+   "path": "更新说明_V0.9.3.md",
+   "bytes": 4378,
+   "sha256": "06db48045d4ae7cbbcb5b6b2b38fd148c5380f296575c48719fd73a853e9ad47"
+  },
+  {
+   "path": "更新说明_V0.9.4.md",
+   "bytes": 3614,
+   "sha256": "4419be4cb81a84f4b91431740e263987a6c6f55dc0b24e40ab1dd9d9309f7b8a"
+  },
+  {
+   "path": "更新说明_V0.9.5.md",
+   "bytes": 3410,
+   "sha256": "d5bffd3021ea6799a8617cfeb57192ad23033d79141d21f1cc48a302c1bc4bbb"
+  },
+  {
+   "path": "更新说明_V0.9.6.md",
+   "bytes": 2958,
+   "sha256": "4ce553360b5b84e9c5525df141881206f13cbc18ac8ba575e0505a6b016c12bb"
+  },
+  {
+   "path": "更新说明_V0.9.7.md",
+   "bytes": 2147,
+   "sha256": "91103aadca129d28477683d224fea9a977ffa02f406e650bccddfc3eccbdf7eb"
+  },
+  {
+   "path": "更新说明_V0.9.8.md",
+   "bytes": 2274,
+   "sha256": "c9f36ea5f84825e5cde94c6a4a5b74b2e0d5a031710df5248283053c2ecc5dfa"
+  },
+  {
+   "path": "更新说明_V0.9.9.md",
+   "bytes": 1873,
+   "sha256": "689b70be19acc4f4fdb95f985d56ceb033332f58364a94a6c3ae3801fccc4735"
+  },
+  {
+   "path": "更新说明_V0.9.10.md",
+   "bytes": 1776,
+   "sha256": "2ea9859cc28f3e4a94a8258a1aa4f8a0ee0f3233ea89da52807f7f8bc3b36fa9"
+  },
+  {
+   "path": "更新说明_V0.9.11.md",
+   "bytes": 1915,
+   "sha256": "93c24202b35b42df7a0e2ee68fee50e2fe95e6413b1789d73384e0bf4aade8e8"
+  },
+  {
+   "path": "验收截图/01_排盘_桌面.png",
+   "bytes": 158900,
+   "sha256": "81133de413931ba1e30501b1f3e7d4e1b1d3dfa32393cfcd1726e694573dae36"
+  },
+  {
+   "path": "验收截图/02_详批_桌面.png",
+   "bytes": 123941,
+   "sha256": "13ad1361e0845bd16f1c7fb386e111d2e9486267c5dd1d8cdb10d5b9f8fe42e0"
+  },
+  {
+   "path": "验收截图/03_教学_桌面.png",
+   "bytes": 122328,
+   "sha256": "3e0a5a14e7939fedf441214e140b80a910b2c4413f24b59a18f6eee9f9e34265"
+  },
+  {
+   "path": "验收截图/04_书斋_桌面.png",
+   "bytes": 125027,
+   "sha256": "3654ad590ae2daba65b657443fb9d5acdd831c3a0b7ffa9144149086e2d6ae59"
+  },
+  {
+   "path": "验收截图/05_排盘_手机.png",
+   "bytes": 130609,
+   "sha256": "b7943c55056bae55fbf73bb86042f7d2a5babfb444eab1aabc33ede1ffcf3211"
+  },
+  {
+   "path": "验收截图/06_教学_手机.png",
+   "bytes": 236875,
+   "sha256": "109130ad7a8690637565247b6cea6826f2c7a3036ad5c8a73b6cb248101b835c"
+  },
+  {
+   "path": "验收截图/07_离线全文阅读.png",
+   "bytes": 137540,
+   "sha256": "9b2c397498ee1ffcc087026532a3ec3fad5a1be16ad1b88a974a442b31adac69"
+  },
+  {
+   "path": "验收截图/08_男女教学专题.png",
+   "bytes": 103417,
+   "sha256": "8dcc2ed1a6f9c7731b9deab169bee8d0792501a285aac64637c52fe78cbac05b"
+  },
+  {
+   "path": "验收截图/09_十二步女命实训.png",
+   "bytes": 80628,
+   "sha256": "b3f439b996328198490a0be583aecebe805e0ade7b8b8c0cf2f0534ab30e1385"
+  },
+  {
+   "path": "验收截图/10_离线阅读_手机.png",
+   "bytes": 36547,
+   "sha256": "9d1f95d615683605841acf48608a01ac9ffe1ac0585218f1196f783e35075e4b"
+  },
+  {
+   "path": "验收截图/11_V03_手动地点.png",
+   "bytes": 131998,
+   "sha256": "6a48c9aaac02800edfa64864c6603d390a327005c9d48c2ee1fa8c27910a0d21"
+  },
+  {
+   "path": "验收截图/12_V03_大运流年.png",
+   "bytes": 175269,
+   "sha256": "34bfdc4c9d260047aea5f54c6b96070af9734cb699131df0849ed47fcc4bff83"
+  },
+  {
+   "path": "验收截图/13_V03_基础总表.png",
+   "bytes": 75164,
+   "sha256": "0b88b41b81d3145b5fa5e30430b474fd351a18c45a2e8758608819b31eb75af7"
+  },
+  {
+   "path": "验收截图/14_V03_流年手机.png",
+   "bytes": 49100,
+   "sha256": "ed289ac1b9334cc58a7fefcaacef8ec936fc87e555c4a7209780c3823a6daa8d"
+  },
+  {
+   "path": "验收截图/测试报告导出.md",
+   "bytes": 11434,
+   "sha256": "690286b1469b23d8b7e2cc72d1738e072b5e5abbc2d4a41a4570a3c55d301cdb"
+  },
+  {
+   "path": "验收记录.md",
+   "bytes": 2810,
+   "sha256": "554462c7104c310ab0ab351151893430350190b83e6a1a0ca1bc28227e0ad3b9"
+  }
+ ]
+}
