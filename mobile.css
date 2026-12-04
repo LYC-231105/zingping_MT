@@ -1071,3 +1071,67 @@ body {
   .annual-head b { font-size: 17px; }
   .eight-src .eight-body p { font-size: 12px; }
 }
+
+/* ---------- 10. 批八字流程（手机端） ---------- */
+@media screen and (max-width: 1024px) {
+  .flow-layout { grid-template-columns: 1fr; gap: 12px; }
+  /* 十六步目录改成吸顶横滑的步骤条，别让它在正文前面吃掉一屏 */
+  .flow-layout > .flow-toc {
+    position: sticky;
+    top: calc(var(--mt-top-h) + var(--mt-safe-t));
+    z-index: 30;
+    margin: 0 calc(var(--mt-pad) * -1) 4px;
+    padding: 9px 12px;
+    background: #f8f6f0f2;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    box-shadow: none;
+    max-height: none;
+    overflow: visible;
+  }
+  .flow-toc h3, .flow-toc > small { display: none; }
+  .flow-nav {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 0;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .flow-nav::-webkit-scrollbar { display: none; }
+  .flow-nav a {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 34px;
+    padding: 0 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: #fffdf8;
+    font-size: 11.5px;
+    white-space: nowrap;
+  }
+  .flow-nav a span { max-width: none; }
+  .flow-nav a i { font-size: 10px; }
+  .ftag { font-size: 9px; }
+  .flow-card { scroll-margin-top: calc(var(--mt-top-h) + var(--mt-safe-t) + 52px); }
+  .flow-head { padding: 13px 13px 0; gap: 8px; }
+  .flow-num { font-size: 22px; }
+  .flow-head h2 { font-size: 15px; line-height: 1.45; }
+  .flow-verdict { margin: 10px 13px 0; font-size: 13.5px; line-height: 1.8; padding-left: 11px; }
+  .flow-facts { margin: 11px 13px 0; }
+  .flow-facts > div { grid-template-columns: 1fr; gap: 2px; padding: 7px 0; }
+  .flow-facts dt { font-size: 11.5px; }
+  .flow-facts dd { font-size: 12.5px; }
+  .flow-caveat { margin: 11px 13px 0; font-size: 11px; }
+  .flow-links { margin: 10px 13px 0; }
+  .flow-probes { margin: 11px 13px 0; }
+  .flow-bars { margin: 11px 13px 0; }
+  .fbar { grid-template-columns: 84px 1fr 30px; font-size: 11.5px; }
+  .flow-intro-body { padding: 0 13px 14px; }
+  .flow-intro-body p { font-size: 12.5px; }
+}

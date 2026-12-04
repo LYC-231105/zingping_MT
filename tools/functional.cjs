@@ -237,6 +237,28 @@ async function run({ label, base, vp }) {
     await sleep(900);
     rec('命例：载入示范命盘', caseBtn && (await page.evaluate(() => location.hash === '#chart' && !!document.querySelector('.chart-table'))));
 
+    // ---------- 批八字流程 ----------
+    await go('#flow', 900);
+    rec('批盘流程：十六步齐全', await page.evaluate(() => document.querySelectorAll('.flow-card').length === 16));
+    rec('批盘流程：目录与正文对应', await page.evaluate(() => document.querySelectorAll('.flow-nav a').length === 16 && document.querySelectorAll('.flow-nav a').length === document.querySelectorAll('.flow-card').length));
+    rec('批盘流程：每一步都有结论', await page.evaluate(() => [...document.querySelectorAll('.flow-card .flow-verdict')].every(e => (e.textContent || '').trim().length > 6)));
+    rec('批盘流程：无计算失败', await page.evaluate(() => !document.body.innerText.includes('算不出来')));
+    rec('批盘流程：第十步明确不做', await page.evaluate(() => { const c = document.querySelector('#flow-10'); return !!c && c.textContent.includes('不做'); }));
+    rec('批盘流程：第十一步不列病名', await page.evaluate(() => { const c = document.querySelector('#flow-11'); return !!c && c.textContent.includes('不列病名'); }));
+    rec('批盘流程：点目录能跳转', await page.evaluate(async () => {
+      const a = document.querySelector('.flow-nav a[data-scroll="flow-12"]');
+      if (!a) return false;
+      const before = window.scrollY;
+      a.click();
+      /* 页面用的是 smooth 滚动，长页面要等它走完 */
+      await new Promise(r => setTimeout(r, 1800));
+      const el = document.querySelector('#flow-12');
+      if (!el) return false;
+      const r2 = el.getBoundingClientRect();
+      return window.scrollY > before && r2.top > -120 && r2.top < window.innerHeight;
+    }));
+    rec('批盘流程：无横向溢出', await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1));
+
     // ---------- 八步解盘 ----------
     await go('#chart', 500);
     await page.evaluate(() => document.querySelector('[data-action="demo"]')?.click());

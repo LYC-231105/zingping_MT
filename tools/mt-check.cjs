@@ -28,6 +28,7 @@ const DEVICES = [
 const ROUTES = [
   ['chart', '#chart', '排盘'],
   ['analysis', '#analysis', '详批'],
+  ['flow', '#flow', '流程'],
   ['eight', '#eight', '八步'],
   ['ai', '#ai', 'AI'],
   ['work', '#work', '带练'],
@@ -40,7 +41,7 @@ const ROUTES = [
   ['about', '#about', '依据'],
 ];
 
-const SCROLLERS = '.mt-scroll,.annual-strip,.pro-head,.ref-table-wrap,.ai-chips,.report-toc,.work-toc,.luck-scroll,.section-tabs,.course-list,.academy-tabs,.luck-start,.ai-thread,.reader-toc';
+const SCROLLERS = '.mt-scroll,.annual-strip,.pro-head,.ref-table-wrap,.ai-chips,.report-toc,.work-toc,.luck-scroll,.section-tabs,.course-list,.academy-tabs,.luck-start,.ai-thread,.reader-toc,.flow-nav,.flow-toc';
 
 (async () => {
   const browser = await puppeteer.launch({
