@@ -685,6 +685,8 @@ body {
   .ai-body { padding: 13px 14px 15px; }
   .ai-lead { font-size: 12.5px; line-height: 1.85; }
   .ai-thread {
+    /* dvh 在 iOS 15.0—15.3 还没有，先给 vh 兜底，否则整条 max-height 失效、对话区会无限拉长 */
+    max-height: min(50vh, 430px);
     max-height: min(50dvh, 430px);
     min-height: 140px;
     padding: 11px;
