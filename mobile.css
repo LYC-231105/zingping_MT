@@ -428,11 +428,13 @@ body {
   }
   .check-label { font-size: 12.5px; line-height: 2.1; }
   .check-label input[type="checkbox"] {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
     min-height: 0;
     flex: none;
-    accent-color: var(--wine);
+    padding: 0;
+    margin: 0 9px 0 0;
+    background-size: 13px 13px;
   }
   .submit-area .button,
   .submit-area button {
@@ -781,6 +783,11 @@ body {
   .ss-grid,
   .palace-grid,
   .tc-grid { grid-template-columns: 1fr; }
+  /* 验盘要列全天十二个时辰，单列会拉出一屏多的空卡片，这里压成两列 */
+  .cand-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+  .cand-item { padding: 9px 8px; }
+  .cand-item b { font-size: 11.5px; }
+  .cand-item .cand-pillar { font-size: 17px; }
   .book-card { padding: 17px 15px; gap: 14px; }
   .book-cover { height: 112px; width: 70px; }
   .book-cover span { font-size: 14px; letter-spacing: 1.5px; right: 10px; top: 9px; }
