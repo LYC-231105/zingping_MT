@@ -1089,7 +1089,7 @@ body {
 /* ---------- 9. 八步解盘（手机端） ---------- */
 @media screen and (max-width: 1024px) {
   .eight-page { gap: 13px; max-width: none; }
-  .eight-card .eight-body { padding: 0 13px 14px; }
+  .eight-body { padding: 0 13px 14px; }
   .eight-facts { grid-template-columns: 1fr 1fr; gap: 8px; }
   .eight-facts > div:last-child { grid-column: 1 / -1; }
   .eight-facts > div { padding: 8px 10px; }
